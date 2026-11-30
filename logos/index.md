@@ -14,7 +14,6 @@ eleventyNavigation:
   <div id="gallery" class="grid bleed gallery--static">
   <ul>
     <li><img src="/img/speedy/branding/rosewood-homestead-logo-rectangle-color.png" alt="Rosewood Homestead logo" loading="lazy" decoding="async" /></li>
-    <li><img src="/img/speedy/branding/ju-food-hub-logo.jpg" alt="Jericho Underhill Food Hub logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/harvest-crossing-logo.jpg" alt="Harvest Crossing logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/ucu-logo.jpg" alt="United Church of Underhill logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/covered-bridge-logo.jpg" alt="The Covered Bridge Blueberry u-pick farm logo" loading="lazy" decoding="async" /></li>
@@ -26,6 +25,7 @@ eleventyNavigation:
     <li><img src="/img/speedy/branding/in-law-brewing-logo-1.jpg" alt="In Law Brewing alternate logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/in-law-brewing-1.jpg" alt="The owners of In Law Brewing sitting on a beer trailer with branded cups and swag in hand" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/in-law-brewing-logo-2.jpg" alt="In Law Brewing logo" loading="lazy" decoding="async" /></li>
+    <li><img src="/img/speedy/branding/ju-food-hub-logo.jpg" alt="Jericho Underhill Food Hub logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/browns-river-farm-logo.jpg" alt="Brown's River Farm logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/wildcats-logo.jpg" alt="Wildcats logo" loading="lazy" decoding="async" /></li>
     <li><img src="/img/speedy/branding/hampshire-logo.jpg" alt="Hampshire logo" loading="lazy" decoding="async" /></li>

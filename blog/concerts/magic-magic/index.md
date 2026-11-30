@@ -8,7 +8,7 @@ tags:
   - concert
 date: 2026-10-23
 concerts:
-  event-date: 2026-10-23
+  event-date: 2010-09-10
   venue: "TT the Bear's Place"
   artist:
     - Magic Magic
