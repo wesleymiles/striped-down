@@ -9,6 +9,7 @@
   "scripts": {
     "start": "npx eleventy --serve",
     "build": "NODE_ENV=production eleventy",
+  "build:css": "node -e \"const CSS=require('clean-css');const c=new CSS();const fs=require('fs');const src=fs.readFileSync('css/main.css','utf8');const out=c.minify(src);fs.writeFileSync('css/main.css',out.styles);print('CSS minified: ' + str(round((1-len(out.styles)/len(src)*100),1)) + '% reduction')\"",
     "check-images": "./scripts/check-image-cases.sh",
     "fix-image-orientation": "./scripts/fix-image-orientation.sh",
     "fetch-comics-covers": "node scripts/fetch-comics-covers.mjs",
