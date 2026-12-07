@@ -49,9 +49,9 @@ body::after {
   left: 0;
   width: 100%;
   min-height: 100%;
-  background-image: url("/img/pattern-needles.jpg");
-  background-size: 15%;
-  opacity: 0.2;
+  background-image: url("/img/pattern-needles.png");
+  background-size: 20%;
+  opacity: 0.3;
   z-index: -1; 
 }
 
@@ -72,8 +72,8 @@ body {
 body {
   background-color: #fafafa;
   background-clip: content-box;
-  /* font-family: var(--sans-serif-system); */
-  font-family: var(--sans-serif);
+  font-family: var(--sans-serif-system); 
+  /*font-family: var(--sans-serif);*/
 }
 
 @font-face {
@@ -412,11 +412,7 @@ ol {
 
 
 h1, h2, h3{  
-  /* fallback font attributes */
-  /* font-family: 'Arial Narrow', Impact, Bahnschrift, 'DIN Alternate', 'Franklin Gothic Medium', 'Nimbus Sans Narrow', sans-serif-condensed, sans-serif; */
-  /* font-family: var(--sans-serif-system); */
-  /* font-family: var(--serif-system); */
-  /* font-family: var(--serif); */
+  font-family: var(--serif-var), var(--serif-system);
   line-height: 1.1;
   margin-bottom: 1em;
   font-weight:600;
@@ -426,14 +422,12 @@ h1, h2, h3{
 
 h1 {
   font-size: 3em;
-  font-family: var(--serif-var), var(--serif-system);
   font-weight: normal;
   letter-spacing: -2px;
   margin-bottom: .5em;
   line-height: 1;
 }
 
-  /* h1 span { color: #587155; font-style: italic;  } */
 
 
 h2 {
@@ -441,13 +435,11 @@ h2 {
   font-weight: normal;
   letter-spacing: -1px;
   margin: 0 0 1em;
-  font-family: var(--serif-var), var(--serif-system);
 }
   h2:not(:first-child) {  margin-top: 3em; }
 
 
 h3 {
-  font-family: var(--serif-var), var(--serif-system);
   font-weight: normal;
   font-size: 1.3em;
   /* margin-bottom: .3em; */

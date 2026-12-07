@@ -26,7 +26,7 @@ function getGitDate(filePath) {
 }
 
 const IMAGE_MAX_WIDTH = 1600;
-const IMAGE_WIDTHS = [450, 750, IMAGE_MAX_WIDTH];
+const IMAGE_WIDTHS = [450, 1700];
 
 async function processImage(src, options = {}) {
   const absPath = path.join(__dirname, src);
@@ -36,11 +36,11 @@ async function processImage(src, options = {}) {
   }
 
   const ext = path.extname(src).slice(1).toLowerCase();
-  const format = ext === "jpg" ? "jpeg" : ext;
+  const format = ext === "jpg" ? "jpeg" : ext === "webp" ? "webp" : ext;
 
   const defaultOptions = {
     widths: IMAGE_WIDTHS,
-    formats: [format],
+    formats: ['jpeg', 'webp'],
     outputDir: path.join(__dirname, "_site", path.dirname(src)),
     urlPath: "/" + path.dirname(src),
     cache: true,
@@ -338,16 +338,27 @@ eleventyConfig.addAsyncShortcode("image", async function (src, alt, caption = ""
   const resolvedSrc = resolveImagePath(src, this);
   const processed = await processImage(resolvedSrc);
   const img = processed.full;
-  const imageHtml = `<img src="${img.url}" width="${img.width}" height="${img.height}" alt="${alt || ''}" loading="lazy" decoding="async">`;
+  
+  // Build a <picture> element with WebP + JPEG fallback
+  // The image processing generates both formats; we construct URLs from the processed result
+  const webpUrl = img.url.replace(/\.\w+$/, '.webp');
+  const jpegUrl = img.url;
+  
+  const pictureHtml = `
+    <picture>
+      <source srcset="${webpUrl}" type="image/webp">
+      <img src="${jpegUrl}" width="${img.width}" height="${img.height}" alt="${alt || ''}" loading="lazy" decoding="async">
+    </picture>
+  `;
   
   if (caption) {
     const captionHtml = link 
       ? `<a href="${link}">${caption}</a>` 
       : caption;
-    return `<figure>${imageHtml}<figcaption>${captionHtml}</figcaption></figure>`;
+    return `<figure>${pictureHtml}<figcaption>${captionHtml}</figcaption></figure>`;
   }
   
-  return `<div>${imageHtml}</div>`;
+  return `<div>${pictureHtml}</div>`;
 });
 
 
@@ -416,7 +427,14 @@ eleventyConfig.addAsyncShortcode("image", async function (src, alt, caption = ""
   if (process.env.NODE_ENV === "production") {
     eleventyConfig.addTransform("htmlmin", function (content, outputPath) {
       if (outputPath && outputPath.endsWith(".html")) {
-        return htmlmin.minify(content, { removeComments: true });
+        return htmlmin.minify(content, {
+          removeComments: true,
+          collapseWhitespace: true,
+          collapseBooleanAttributes: true,
+          removeAttributeQuotes: true,
+          removeRedundantAttributes: true,
+          sortAttributes: true
+        });
       }
       return content;
     });
