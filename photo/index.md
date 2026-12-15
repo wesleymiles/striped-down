@@ -11,7 +11,7 @@ date: 2026-12-07
 
 
 <div class="grid bleed">
-  {% image "img/work-stairs.jpg", "Random photo", "Taken from my workplace: 10/22/12, 12:36PM" %}
+  {% image "img/work-stairs.jpg", "Random photo", "Taken from my workplace 10/22/12" %}
 </div>
 
 
