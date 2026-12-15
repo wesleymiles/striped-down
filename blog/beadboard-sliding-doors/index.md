@@ -1,123 +1,131 @@
 ---
 
 layout: blog.liquid
-title: Making sliding beadboard cabinet doors
-description: Making sliding cabinet doors with beadboard panels and oak shaker frames — for a cabinet above a washer/dryer with no room for swing-out doors. An in-progress tutorial.
-tags: ["posty", "home"]
-date: 2026-07-27
+title: Building bypass sliding cabinet doors
+description: Finish work for a cavity above the washer/dryer.
+tags: ["post", "home"]
+date: 2026-12-13
 
 ---
 
 
-We redid our bathroom this summer. Our contractor did 70% of it and we did the final touches to save on cost. When it came to the cabinet above our newly stacked washer/dryer I came up dry on tutorials for sliding doors. None matched my project exactly: beadboard panels with a shaker-style frame, so I figured I'd document it as I go.
 
+When our contractor finished the bathroom remodel, he left an open space above the washer/dryer cabinet. We were doing the final paint, moving a ceiling light, replacing the fan, shower tile, and shower door ourselves to save $$, so closing in that opening became one more thing on my list. 
 
+The washer/dryer stands roughly my height, 5'10", so out of reach for my family without a stool. This was of aesthetic importance to them; functional to me.
 
-The washer/dryer stands roughly my height, 5'10". Out of reach for my family without a stool, so this was of aesthetic importance to them, functionality to me. 
+I came up dry on tutorials for sliding doors. None matched my project exactly: beadboard panels, and I planned a shaker-style frame around them, so I figured I'd document it as I go.
+{% image "images/cabinet-no-face.jpg", "Open cabinet space above the washer and dryer", "The open space above the washer/dryer that needed closing in", "", "eager" %}
 
+## Doors or sliders?
 
+Standard hinged doors were the obvious answer. A pre-made unfinished cabinet box with doors was $150 at Home Depot. I could just slide it in and hide any gaps and be done with it. I also kept my ear to local marketplace rumblings for a few weeks, but nothing materialized.
 
-
-## Why sliding doors
-
-My first thorugh was standard side-opening doors. A pre-made unfinished cabinet box with doors was $150 at Home Depot. I could just slide it in and hide any gaps and be done with it. Then I kept my ear to fb Marketplace for cabinet doors in the right size for a few weeks, but nothing materialized.
-
-Sliding won for a few reasons:
+Bypass sliders won for a few reasons:
 
 - **No swing clearance needed.** In a tight bathroom with the cabinet facing the glass shower doors, two 20-inch doors would be awkward.
 - **Simpler hardware.** I could do it all myself. No hinges or hardware, beyond handles.
-- **Looks intentional.** Our 1930's home has beadboard in many rooms (including the new vanity in the bathroom)
+- **Looks intentional.** Our 1930's home has beadboard throughout.
 
----
-
-
-
-## The technique (the basics)
+## How sliding doors work
 
 The principle is simple and shows up in every tutorial I found:
 
-1. **The top groove is taller than the bottom groove.** This lets you tilt the door up into the top channel, then drop it down into the bottom channel.
+1. **The top groove is deeper than the bottom groove.** This lets you tilt the door up into the top channel, then drop it down into the bottom channel.
 2. **The bottom groove is shallower and narrower.** This is the sliding surface. The less material contacting the floor of that groove, the easier the slide.
-3. **Wax the bottom channel.** A block of paraffin makes a noticeable difference.
+3. **Wax the bottom channel.** Or soap. I used soap to reduce that friction. 
 
 Some higher-end builds use thick doors with a routed bottom edge that reduces contact to a thin ridge. Mine won't go that far, but the principle holds.
 
----
+## The tracks
+
+Two tracks, two methods. I built the track for the top and bottom one differently. 
+
+**Top track**: There happened to be an odd 3” gap on the ceiling plywood of the cabinet. I used this space to place a plywood with channels cut into it. 
+
+{% image "images/top-channel.jpg", "Top track channel routed into a plywood fill piece", "Top channel cut from a fitted plywood fill piece" %}
+
+{% image "images/top-channel-one-cut.jpg", "Top channel after a single cut", "Top channel one cut" %}
+
+**Bottom track:** I cut the ridges as three separate strips and glued them to the floor of the cabinet. I did this because I had less space to play with, so this method removes a quarter inch of height allowing the door to sit directly on the existing cabinet floor. 
+
+{% image "images/bottom-rail-guides.jpg", "Bottom rail guides for the sliding doors", "Bottom rail guides" %}
+
+{% image "images/top-bottom-channels.jpg", "Top and bottom channels side by side", "Top channel deeper than and bottom" %}
 
 
+Top measurements
+- Track 1 (Rear):  7/16" Wide  ×  3/8" Deep
+- Center Divider:  1/4" Solid Wood Wall
+- Track 2 (Front): 7/16" Wide  ×  3/8" Deep
 
-## My specific situation
+Bottom measurements
+- Track 1 (Rear):  7/16" Wide  ×  1/8" Deep
+- Center Divider:  1/4" Solid Wood Wall
+- Track 2 (Front): 7/16" Wide  ×  1/8" Deep
 
-Every project is different, and mine had a few constraints worth spelling out.
+My constraint: the cabinet was already built. I couldn't cut grooves directly into the floor or ceiling of the cabinet box while building compared to [many of the tutorials](https://www.youtube.com/watch?v=4evuY2BQ2DY) [I came across](https://www.youtube.com/watch?v=zqNpsmjB8Jk). Routing the channels in place wasn't something I was comfortable with either. 
 
-**The cabinet was already built.** I couldn't cut grooves directly into the floor or ceiling of the cabinet box while building — it was done. Routing the channels in place wasn't something I was comfortable with either. So I'm building the channel system as applied strips, glued and nailed in place.
 
-**The top plywood didn't reach the end.** When my contractor built the cabinet box, the top piece of plywood fell about a foot short of the opening. That gap turned out to be a gift: I cut a separate piece of plywood to fill it, sized exactly to the opening, and I'll cut the top channel directly into that piece before installing it. The bottom strip and this top piece can be aligned independently and perfectly.
+## What didn't work
 
----
+In theory, the beadboard alone seemed too rustic — barn-ish, garage-ish. Adding an border was meant to do what a mat does for a photograph: frame it, contain it, elevate it. 
 
+I ordered thin framing to match the wood type. It looked great on the garage floor. After staining and prepping it, it was too busy in the actual cavity. Beadboard + border + frame of cabinet + oil-rubbed brass pulls = too much. 
+
+{% image "images/frame-and-panels.jpg", "Beadboard panels with oak shaker frames", "Frame and panels" %}
+
+{% image "images/shaker-trim-stained.jpg", "Stained oak shaker trim pieces", "Shaker trim stained" %}
+
+While I was still deciding to use them, I tried cutting four on the chop saw at once. I either rushed it or didn't clamp close enough to the blade. All four blew out. The chop saw's sliding mechanism made it worse — should have just plunged straight down. These borders just weren’t meant to be. Next time I’ll use a table saw or circular saw with a fence for thin trim pieces. Obvious in hindsight.
+
+{% image "images/frame-fail.jpg", "Oak trim blown out on the chop saw", "Frame fail — chop saw blowout. Yes, my blue-tape dust collecting guide needs some love." %}
+
+
+## The pulls
+
+I took forever deciding on a product. The use-case was unique because these doors are thinner than most. 
+
+The ones I went with needed more depth than my 1/4" door material could give them. I had to reinforce the doors from behind with another 1/4” piece so they’d mount solidly. 
+
+Here, I learned what a [Forstner bit](https://sawsonskates.com/forstner-bit/) is. I picked one up at the hardware store that matched the width of the pulls, made two end holes, then connected them with a jigsaw. 
+
+This was finish work, so I attacked it with full anxiety. 
+
+{% image "images/drill-for-pulls.jpg", "Drilling for the flush pulls with a Forstner bit", "Drill for pulls" %}
+
+{% image "images/pulls-in.jpg", "Oval brass flush pulls installed in the doors", "Pulls in, panels stained" %}
+
+{% image "images/pulls-in-full.jpg", "Flush pulls mounted on the reinforced doors", "Pulls in full" %}
 
 
 ## Materials
 
-- **Doors:** ¼" beadboard, framed with ⅛" hobby red oak for the shaker border
-- **Cabinet box:** ¾" oak plywood, stained light red
-- **Channel strips (bottom):** ⅜" pine, ripped into strips ~4" wide, then cut down to channel pieces
-- **Channel piece (top):** cut directly from a fitted plywood fill piece
+{% image "images/materials.jpg", "Materials laid out for the build", "Materials" %}
 
-The beadboard/oak shaker combination came out of a conversation with Claude. The beadboard alone felt too rustic — barn-ish, garage-ish. Adding an oak border is meant to do what a mat does for a photograph: frame it, contain it, elevate it. Whether that works in practice I'll find out when I get there.
-
----
-
+- **Doors:** 2x4' piece of ¼" oak beaded plywood from home depot - $30
+- **Trim:**  ⅛" x 6½" red oak thin lumber, from specialty store - $20
+- **Channel strips (bottom):** ⅜" pine, ripped into strips ¾" wide, then cut down to channel pieces - used scrap
+- **Channel piece (top):** cut directly from a fitted ¾" plywood fill piece - used scrap
+- **Pulls:** 4” oval brass flush [https://realcraft.com/products/solid-brass-oval-flush-pull-4](https://realcraft.com/products/solid-brass-oval-flush-pull-4) - $20
 
 
-## Where I am now
+## Tools
 
-**Done:**
+- Table saw (ripping the plywood doors; cutting the top and bottom channels)
+- Combination square
+- Wood glue (for both channels)
+- Stain
+- Drill, forstner bit and a jigsaw (for the flush pulls)
+- Chop saw (fine for crosscuts, but not thin trim)
 
-- Bottom channel strip cut and glued in place
-- Top channel strip cut, temporarily placed for measurement
-- Both doors cut to size and test-fit — they slide
-- Spacer math done: ¼" door thickness needs slightly oversized grooves (working out the exact spec as I go)
+{% image "images/doors-up.jpg", "Doors tilted up into the top channel", "Doors up" %}
 
-**Screwup log:**
-
-- Tried to rip four thin shaker trim pieces on the chop saw. Rushed it, probably didn't clamp close enough to the blade. All four blew out. The chop saw's sliding mechanism made it worse — should have just plunged straight down. Two good door panels, zero usable trim pieces.
-- Ordered a new length of ⅛" hobby red oak to replace them.
-
-**Still to do:**
-
-- Cut shaker frame pieces and glue/nail to door panels
-- Finalize channel spacers and nail bottom strip permanently
-- Install top fill piece with routed/cut top channel
-- Install doors
-- Wax
-- Finish (stain? paint? TBD)
-
----
+{% image "images/final-tall.jpg", "Finished sliding beadboard cabinet doors", "Final tall, trim hiding ply edges" %}
 
 
+## How it turned out
 
-## Notes for anyone following along
+First off, the doors work. The vertically-lined board looks intentional next to the oak cabinet. The pulls match the room's hardware.  It was the last piece of the remodel to call it complete. 
 
-A few things I'd have done differently if starting from scratch:
-
-- **Build the channels into the cabinet as you go.** If you're building the box yourself, cut the grooves before assembly. Much easier than retrofitting strips.
-- **Use a table saw or circular saw with a fence for thin trim pieces, not a chop saw.** Obvious in hindsight.
-- **Test-fit before finishing.** I cut both doors and confirmed fit before touching trim. Saved me from a worse screwup.
-
-Photos coming as I finish. This is still in progress.
-
-
-
-
-
-
-
-
-
-
-
-### may add later?
-
-The project was full bathroom gut-and-redo. Contractor handled the big stuff — shower threshold, shower niche, framing conversion of '70s fiberglass shower to concrete, vanity install, plumbing. We took over the finish work to cut costs, which meant: tiling the shower walls, hanging the shower door, trim, painting, and this cabinet. He left a clean rough job. We left him without the satisfying finish he would have given it. That's the deal we made and we appreciated the flexibility.
+Out of pocket, this came to about $90 (and $20 was the trim I ended up scrapping), compared with $150 for a pre-made cabinet. The Forstner bit is a bad boy I now own.

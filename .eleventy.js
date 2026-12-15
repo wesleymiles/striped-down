@@ -330,7 +330,7 @@ module.exports = function (eleventyConfig) {
 // ==================================================
 // IMAGE SHORTCODES
 // ==================================================
-eleventyConfig.addAsyncShortcode("image", async function (src, alt, caption = "", link = "") {
+eleventyConfig.addAsyncShortcode("image", async function (src, alt, caption = "", link = "", loading = "lazy") {
   if (!src) {
     console.warn("Image shortcode called without src parameter");
     return "";
@@ -347,7 +347,7 @@ eleventyConfig.addAsyncShortcode("image", async function (src, alt, caption = ""
   const pictureHtml = `
     <picture>
       <source srcset="${webpUrl}" type="image/webp">
-      <img src="${jpegUrl}" width="${img.width}" height="${img.height}" alt="${alt || ''}" loading="lazy" decoding="async">
+      <img src="${jpegUrl}" width="${img.width}" height="${img.height}" alt="${alt || ''}" loading="${loading}" decoding="async">
     </picture>
   `;
   
