@@ -95,7 +95,7 @@ This was finish work, so I attacked it with full anxiety.
 {% image "images/drill-for-pulls.jpg", "Drilling for the flush pulls with a Forstner bit", "Drill for pulls" %}
 
 {% image "images/pulls-in.jpg", "Oval brass flush pulls installed in the doors", "Pulls in, panels stained" %}
-
+replace all unconnected link tiles with RHS link tile compact. components
 {% image "images/pulls-in-full.jpg", "Flush pulls mounted on the reinforced doors", "Pulls in full" %}
 
 
